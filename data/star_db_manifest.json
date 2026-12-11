@@ -1,0 +1,82 @@
+{
+  "repo": "jianghulun123/star_matching",
+  "tag": "db-v6-mag10",
+  "base_url": "https://github.com/jianghulun123/star_matching/releases/download/db-v6-mag10",
+  "mag_limit": 10.0,
+  "format_version": 6,
+  "files": {
+    "shared_g10.bin": {
+      "size": 22049111,
+      "sha256": "3ee7b4bb7fd705ba7e9b6d965bb0741e56e0c8dae157be3c90980129c2ee78af"
+    },
+    "tetra3_g10_fov1.0-2.0.pattern.bin": {
+      "size": 627279584,
+      "sha256": "49d345ded56e03e39c2c67e8f752d7f37471409c93840c5c002b76480d54dce7",
+      "parts": [
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part01",
+          "size": 104857600,
+          "sha256": "490256db447542c5e9f04179b770c5096a018449b694e5826d17a3049c850cbe"
+        },
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part02",
+          "size": 104857600,
+          "sha256": "59f782ec8c4abd21ada3c9f3cf2a0f8e55819239dd123d1ed816ba0f3c4625e3"
+        },
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part03",
+          "size": 104857600,
+          "sha256": "65aab3c2a19da89302d6d8cc6e5cbdd7d35a4a549b9477521a53afb0890977a2"
+        },
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part04",
+          "size": 104857600,
+          "sha256": "80f7e042f1fb5d014decdddc5e4b86057fc28ab8ee1bf225abd201b1ed982264"
+        },
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part05",
+          "size": 104857600,
+          "sha256": "612f297dd76e30d7a2aaf0ae5ff179146d08a55e992a1d803534fc07914a1f95"
+        },
+        {
+          "name": "tetra3_g10_fov1.0-2.0.pattern.bin.part06",
+          "size": 102991584,
+          "sha256": "85ef628ca501863cc94a12c52febbfdc6d7e79ab941692f0e055b16d237b280d"
+        }
+      ]
+    },
+    "tetra3_g10_fov2.0-10.0.pattern.bin": {
+      "size": 258835206,
+      "sha256": "ea887f499274e27e2b4a084ef23f2b9504f505724802c1d1794efcdad490495b",
+      "parts": [
+        {
+          "name": "tetra3_g10_fov2.0-10.0.pattern.bin.part01",
+          "size": 104857600,
+          "sha256": "5e0fd2e642003e602178f806e23116293ad2715193b8307eed37350f6d74cd5c"
+        },
+        {
+          "name": "tetra3_g10_fov2.0-10.0.pattern.bin.part02",
+          "size": 104857600,
+          "sha256": "8123345b6769d7465c644d94895f71608354df98cc3ba73dddc7e419016c735a"
+        },
+        {
+          "name": "tetra3_g10_fov2.0-10.0.pattern.bin.part03",
+          "size": 49120006,
+          "sha256": "9d2f40b41549456942431ad06b1e94b0b841def0423a094c79545ecddec991cf"
+        }
+      ]
+    },
+    "tetra3_g10_fov10.0-45.0.pattern.bin": {
+      "size": 11292782,
+      "sha256": "f06b718a6200ecf9f227289d79774706ce4f2492619225bd8df6aed961befa47"
+    },
+    "tetra3_g10_fov14.0-30.0.pattern.bin": {
+      "size": 5370291,
+      "sha256": "f9c99612015f9b4af70acc12e7b11d74abea5b1a0db96ad96b1bef190f8a0dcd"
+    },
+    "tetra3_g10_fov50.0-80.0.pattern.bin": {
+      "size": 817174,
+      "sha256": "91b9fbfadb9290cb6a5bfa74d05686b840b90a2334981fa28e074aaa8c66b5ec"
+    }
+  }
+}

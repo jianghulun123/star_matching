@@ -1,0 +1,6 @@
+astroquery>=0.4.12
+astropy>=6.0
+tetra3rs>=0.14
+numpy>=1.26
+scipy>=1.11
+pillow>=10.0

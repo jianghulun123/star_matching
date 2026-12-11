@@ -1,0 +1,5 @@
+name: "star_matching"
+title: "Star Matching"
+description: "Query Gaia stars with astroquery and match a star photo to the catalog with Tetra3rs, then identify a circled star."
+category: "Work and knowledge"
+include_in_prompt: false
